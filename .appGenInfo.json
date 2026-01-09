@@ -1,0 +1,24 @@
+{
+  "generationParameters": {
+    "generationDate": "Thu Jan 08 2026 11:50:16 GMT+0530 (India Standard Time)",
+    "generatorPlatform": "Visual Studio Code",
+    "serviceType": "SAP System (ABAP On-Premise)",
+    "metadataFilename": "",
+    "serviceUrl": "https://azs4appdev.azistagroup.com:44300/sap/opu/odata/sap/ZGW_LS03_APP_SRV",
+    "appName": "z_ls03",
+    "appTitle": "Display Storage Bin",
+    "appDescription": "An SAP Fiori application for Display Storage Bin",
+    "appNamespace": "com.z_ls03",
+    "ui5Theme": "sap_fiori_3",
+    "ui5Version": "1.90.7",
+    "enableCodeAssist": false,
+    "enableEslint": false,
+    "enableTypeScript": false,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.18.5",
+    "template": "Basic V2",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```"
+  }
+}

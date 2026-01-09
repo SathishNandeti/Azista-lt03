@@ -1,0 +1,147 @@
+<mvc:View
+    controllerName="com.zls03.zls03.controller.HomePage"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:form="sap.ui.layout.form"
+>
+    <Page title="Display Storage Bin">
+        <content>
+            <form:SimpleForm
+                editable="true"
+                layout="ResponsiveGridLayout"
+                columnsXL="1"
+                columnsL="1"
+                columnsM="1"
+                columnsS="1"
+                class="sapUiSmallMargin"
+            >
+                <VBox width="100%">
+                    <!-- ROW 1 : Storage Bin + Scan -->
+                    <HBox
+                        alignItems="Center"
+                        class="sapUiSmallMarginBottom"
+                    >
+                        <Input
+                            id="idStorageBin"
+                            placeholder="Scan or Enter Storage Bin"
+                            submit="onSubmit"
+                            width="12rem"
+                        />
+
+                        <Button
+                            text="Scan"
+                            press="onScanStorageBin"
+                            class="sapUiSmallMarginBegin"
+                        />
+                    </HBox>
+
+                    <!-- ROW 2 : Warehouse No + Storage Type -->
+                    <HBox alignItems="Center">
+                        <Label
+                            text="Warehouse No:"
+                            class="sapUiTinyMarginEnd"
+                        />
+                        <Input
+                            id="idWarehouse"
+                            value="A37"
+                            editable="false"
+                            width="4rem"
+                        />
+
+                        <Label
+                            text="Storage Type:"
+                            class="sapUiSmallMarginBegin sapUiTinyMarginEnd"
+                        />
+                        <Input
+                            id="idStorageType"
+                            width="4rem"
+                            submit="onSubmit"
+                        />
+                    </HBox>
+                </VBox>
+            </form:SimpleForm>
+
+            <Table
+                id="idResultTable"
+                items="{/results}"
+                growing="true"
+                growingScrollToLoad="true"
+                class="sapUiSmallMarginTop"
+            >
+                <headerToolbar>
+                    <Toolbar>
+                        <Title text="Storage Bin Details" />
+                    </Toolbar>
+                </headerToolbar>
+
+                <columns>
+                    <Column
+                        minScreenWidth="Tablet"
+                        demandPopin="true"
+                    >
+                        <Text text="Material" />
+                    </Column>
+
+                    <Column
+                        minScreenWidth="Tablet"
+                        demandPopin="true"
+                    >
+                        <Text text="Available Stock" />
+                    </Column>
+
+                    <Column
+                        minScreenWidth="Desktop"
+                        demandPopin="true"
+                    >
+                        <Text text="Description" />
+                    </Column>
+
+                    <Column
+                        minScreenWidth="Tablet"
+                        demandPopin="true"
+                    >
+                        <Text text="Batch" />
+                    </Column>
+
+                    <Column
+                        minScreenWidth="Desktop"
+                        demandPopin="true"
+                    >
+                        <Text text="Storage Unit" />
+                    </Column>
+
+                    <Column
+                        minScreenWidth="Tablet"
+                        demandPopin="true"
+                    >
+                        <Text text="Plant" />
+                    </Column>
+
+                    <Column
+                        minScreenWidth="Tablet"
+                        demandPopin="true"
+                    >
+                        <Text text="Storage Location" />
+                    </Column>
+                </columns>
+
+                <items>
+                    <ColumnListItem>
+                        <cells>
+                            <Text text="{Matnr}" />
+                            <Text text="{Verme}" />
+                            <Text
+                                text="{Maktx}"
+                                wrapping="true"
+                            />
+                            <Text text="{Charge}" />
+                            <Text text="{Lenum}" />
+                            <Text text="{Werks}" />
+                            <Text text="{Lgort}" />
+                        </cells>
+                    </ColumnListItem>
+                </items>
+            </Table>
+        </content>
+    </Page>
+</mvc:View>
